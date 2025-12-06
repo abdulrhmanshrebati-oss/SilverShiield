@@ -1,0 +1,256 @@
+/* ملف: style.css */
+
+/* الإعدادات الأساسية والخطوط */
+body {
+    font-family: 'Cairo', sans-serif; /* استخدام خط عربي احترافي */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: right;
+    direction: rtl; /* لجعل الكتابة من اليمين لليسار */
+    color: #333;
+    background-color: #f7f7f7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* شريط التنقل (Header) */
+header {
+    background-color: #000000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #a70000; /* لون العلامة التجارية */
+    font-size: 24px;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px 15px;
+    display: block;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff0000;
+}
+
+/* قسم البطل (Hero Section) */
+.hero {
+    background: linear-gradient(135deg, #000000, #ff0000);
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+/* Hero image sizing: centered, responsive, and visually balanced */ حجم الصورة الوسطية
+.hero .hero-image {
+    display: block;
+    width: 100%;
+    max-width: 900px; /* cap the image width on large screens */
+    height: auto;
+    margin: 30px auto 0;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .hero .hero-image { max-width: 100%; margin-top: 20px; }
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #000000; /* لون أصفر جذاب */
+    color: #ffffff;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: #e0a800;
+}
+
+/* قسم المميزات (Features) */
+.features {
+    padding: 60px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #ffffff, #000000);
+    color: #000000;
+}
+
+.features h3 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #9b0000;
+}
+
+/* About section */
+.about {
+    padding: 60px 0;
+   background: linear-gradient(135deg, #000000, #ff0000);
+    color: #fff;
+    text-align: center;
+}
+
+.about h3 { font-size: 28px; color: #ffffff; margin-bottom: 12px; }
+.about p { max-width: 900px; margin: 0 auto 18px; font-size: 18px; }
+.about-list { list-style: disc; display: inline-block; text-align: right; padding-left: 20px; margin: 0; }
+.about-list li { margin: 8px 0; font-size: 16px; }
+
+@media (max-width: 768px) {
+    .about { padding: 40px 0; }
+    .about p { font-size: 16px; }
+    .about-list { padding-left: 16px; }
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* تصميم متجاوب (Responsive) */
+    gap: 30px;
+}
+
+.feature-item {
+    padding: 20px;
+    background-color: #f0f8ff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.05);
+}
+
+.feature-item img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    max-width: 100%;
+    object-fit: cover;
+    margin: 0 auto 15px;
+    border-radius: 8px;
+}
+
+.feature-item h4 {
+    color: #a70000;
+}
+
+/* قسم التواصل (CTA Contact) */
+.cta-contact {
+   background: linear-gradient(135deg, #000000, #ffffff);
+    color: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.cta-contact h2 {
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.cta-contact form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.cta-contact input[type="email"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    flex-grow: 1;
+}
+
+/* التذييل (Footer) */
+footer {
+    background-color: #000000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* Footer social links */
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.footer-social .social {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.06);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.footer-social svg { width: 18px; height: 18px; fill: #ffffff; }
+.footer-social .social:hover { background: rgba(255,255,255,0.12); }
+
+@media (max-width: 480px) {
+    .footer-social { gap: 8px; }
+    .footer-social .social { width: 36px; height: 36px; }
+}
+
+/* التعديلات لضمان الاستجابة (Responsive) على الشاشات الصغيرة */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+    }
+    .hero h2 {
+        font-size: 36px;
+    }
+    .feature-item img { width: 110px; height: 110px; }
+
+    .cta-contact form {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 1200px) {
+    .feature-item img { width: 220px; height: 220px; }
+}
